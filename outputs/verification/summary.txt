@@ -1,0 +1,7 @@
+Num genuine orig-orig pairs: 83
+Num genuine orig-prot pairs: 83
+Num imposter pairs: 100
+Threshold: 0.5
+Genuine accept rate (orig-orig): 0.662651
+Genuine accept rate (orig-prot): 0.228916
+Imposter accept rate: 0.000000

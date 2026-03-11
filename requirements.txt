@@ -1,0 +1,10 @@
+torch
+torchvision
+insightface
+onnxruntime
+opencv-python
+numpy
+tqdm
+matplotlib
+scikit-learn
+cv2
