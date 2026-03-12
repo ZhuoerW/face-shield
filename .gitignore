@@ -1,0 +1,4 @@
+data/
+venv/
+experiments/protected_images
+experiments/__pycache__
